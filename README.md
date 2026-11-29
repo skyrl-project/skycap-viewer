@@ -1,6 +1,6 @@
 # skycap-viewer
 
-A browser viewer for [skycap](https://github.com/NovaSky-AI/SkyRL/tree/main/skycap) trajectory records: every model call of an RL rollout, as the trainer saw it, token by token.
+A browser viewer for [skycap](https://github.com/skyrl-project/SkyRL/tree/main/skycap) trajectory records: every model call of an RL rollout, as the trainer saw it, token by token.
 
 Point it at a directory of records and you can:
 
@@ -16,7 +16,7 @@ It is read-only and local: it reads record files from disk, makes no network cal
 You need Node.js 22.15 or newer. There are no dependencies to install and no build step.
 
 ```sh
-git clone https://github.com/NovaSky-AI/skycap-viewer && cd skycap-viewer
+git clone https://github.com/skyrl-project/skycap-viewer && cd skycap-viewer
 node bin/skycap-viewer.js /path/to/records
 ```
 
@@ -69,7 +69,7 @@ skycap-viewer check <dir>...                              # validate records aga
 
 ## Record format
 
-The viewer reads skycap records, `format_version` 1, as specified in [skycap's `docs/format.md`](https://github.com/NovaSky-AI/SkyRL/blob/main/skycap/docs/format.md), and refuses other versions.
+The viewer reads skycap records, `format_version` 1, as specified in [skycap's `docs/format.md`](https://github.com/skyrl-project/SkyRL/blob/main/skycap/docs/format.md), and refuses other versions.
 
 ## Development
 
@@ -81,4 +81,4 @@ The tests run the real views against real and generated records in `test/fixture
 
 ## License
 
-Apache License 2.0, the same license as [SkyRL](https://github.com/NovaSky-AI/SkyRL). See [LICENSE](LICENSE).
+Apache License 2.0, the same license as [SkyRL](https://github.com/skyrl-project/SkyRL). See [LICENSE](LICENSE).
